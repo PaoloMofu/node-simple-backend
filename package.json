@@ -1,0 +1,15 @@
+{
+  "name": "simple-backend",
+  "version": "1.0.0",
+  "description": "FINAL PROJECT",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
